@@ -22,6 +22,7 @@
 ## 📸 실행 화면 (과제 1)
 - 과제 1 코드의 실행 스크린샷  
   ![과제1 실행화면]
+<img width="430" height="573" alt="과제 1" src="https://github.com/user-attachments/assets/e4a3a78b-a0b6-4c26-b44f-4163021421be" />
 
 ---
 
